@@ -17,12 +17,21 @@ Impeccable commands (`/impeccable craft`, `polish`, `live`, etc.) consume these 
 
 ## Skills (`.claude/skills`)
 
-| ação                                 | domínio           | skill                    |
-| ------------------------------------ | ----------------- | ------------------------ |
-| escrever/revisar/refatorar           | `backend/`, geral | `code-standards`         |
-| componentes/páginas/hooks/UI         | `frontend/`       | `react`                  |
-| testes/bugs/mudança de comportamento | ambos             | `tests`                  |
-| commit final, PR, encerrar feature   | ambos             | `finalize-implementation` |
+| ação                              | domínio           | skill                     |
+| --------------------------------- | ----------------- | ------------------------- |
+| criar PRD                         | planejamento      | `criar-prd`               |
+| criar TechSpec                    | planejamento      | `criar-techspec`          |
+| gerar lista de tasks              | planejamento      | `criar-tasks`             |
+| implementar próxima task          | ambos             | `executar-task`           |
+| escrever/revisar/refatorar        | `backend/`, geral | `code-standards`          |
+| componentes/páginas/hooks/UI      | `frontend/`       | `react`                   |
+| design/polish de UI               | `frontend/`       | `impeccable`              |
+| testes/bugs/mudança de comport.   | ambos             | `tests`                   |
+| executar QA (unidade/integr./E2E) | ambos             | `executar-qa`             |
+| corrigir bugs do bugs.md          | ambos             | `executar-bugfix`         |
+| code review / conformidade        | ambos             | `executar-review`         |
+| commit final, PR, screenshots     | ambos             | `finalize-implementation` |
+| consultar docs de libs/APIs       | geral             | `context7`                |
 
 ## Estrutura de pastas (sempre aplicar)
 
